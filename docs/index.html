@@ -2,12 +2,18 @@
 <html lang="en">
   <head>
     <meta charset="utf-8">
-    <meta http-equiv="refresh" content="0; url=http://mail.voort.ca/">
+    <!-- Redirect on button click -->
+    <script>
+      function go() { window.location.href = "https://mail.voort.ca/"; }
+    </script>
     <meta name="referrer" content="no-referrer">
     <meta name="viewport" content="width=device-width, initial-scale=1">
     <title>Redirecting to mail.voort.ca</title>
 
   </head>
   <body>
+  <div style="display:flex;justify-content:center;align-items:center;height:100vh;">
+    <button onclick="go()" style="padding:1rem 2rem;font-size:1.5rem;">Press Here For Mail</button>
+  </div>
   </body>
 </html>
